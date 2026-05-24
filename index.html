@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Fearless Closer Path | Chad Aleo</title>
+<meta name="description" content="Go from a 9-5 to a remote high-ticket closing career. Trained by the rep who sold eight figures and wrote the book on it.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#1c4d43;
+    --forest-2:#256457;
+    --mint:#1bef8c;
+    --mint-dark:#13c673;
+    --teal:#3fdfba;
+    --bg:#FFFFFF;
+    --bg-alt:#F4F8F6;
+    --ink:#15211d;
+    --muted:#5d6b66;
+    --line:#e3ebe7;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Open Sans',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;
+    color:var(--ink);background:var(--bg);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Poppins','Segoe UI',Helvetica,Arial,sans-serif;font-weight:800;line-height:1.14;color:var(--forest);letter-spacing:-0.02em;}
+  h1{font-size:2.5rem;}
+  h2{font-size:1.95rem;}
+  h3{font-size:1.25rem;}
+  p{margin-bottom:1rem;}
+  a{text-decoration:none;color:inherit;}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 22px;}
+  section{padding:74px 0;}
+  .accent{color:var(--mint-dark);}
+
+  .btn{
+    display:inline-block;background:var(--mint);color:#06251a;font-weight:800;font-size:1.05rem;
+    padding:16px 34px;border-radius:10px;border:none;cursor:pointer;font-family:'Poppins',sans-serif;
+    transition:transform .18s ease, box-shadow .18s ease, background .18s ease;box-shadow:0 6px 20px rgba(27,239,140,.35);
+  }
+  .btn:hover{background:var(--mint-dark);color:#fff;transform:translateY(-2px);box-shadow:0 10px 28px rgba(27,239,140,.45);}
+  .btn-sm{padding:11px 22px;font-size:.95rem;}
+
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:70px;}
+  .nav-logo{height:34px;width:auto;}
+  .wordmark{font-family:'Poppins',sans-serif;font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--forest);}
+
+  .hero{background:linear-gradient(155deg,var(--forest) 0%,var(--forest-2) 72%,#2c7565 100%);color:#fff;padding:84px 0 78px;}
+  .hero h1{color:#fff;max-width:17ch;}
+  .hero h1 .hl{color:var(--mint);}
+  .hero-sub{font-size:1.18rem;color:#cfe6df;max-width:44ch;margin:22px 0 28px;}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;}
+  .trust-line{margin-top:24px;font-size:.95rem;color:#9fd3c4;font-weight:600;}
+  .hero-photo{border-radius:16px;overflow:hidden;aspect-ratio:4/5;border:1px solid rgba(255,255,255,.14);box-shadow:0 24px 60px rgba(0,0,0,.35);background:#0f322b;}
+  .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;}
+
+  .cred{background:var(--bg-alt);padding:30px 0;border-bottom:1px solid var(--line);}
+  .cred-grid{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;}
+  .badge{background:#fff;border:1px solid var(--line);border-radius:30px;padding:10px 20px;font-weight:700;font-size:.9rem;color:var(--forest);}
+
+  .lead{font-size:1.15rem;color:var(--muted);max-width:60ch;}
+  .pain-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:34px;}
+  .pain{background:var(--bg-alt);border-left:4px solid var(--mint);padding:20px 22px;border-radius:8px;font-weight:600;color:var(--forest);}
+
+  .alt{background:var(--bg-alt);}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px;}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:30px 26px;transition:transform .2s ease, box-shadow .2s ease;}
+  .card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(28,77,67,.14);}
+  .pill-num{width:46px;height:46px;border-radius:12px;background:var(--forest);color:var(--mint);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.2rem;margin-bottom:16px;font-family:'Poppins',sans-serif;}
+
+  .vsl-box{max-width:820px;margin:36px auto 0;aspect-ratio:16/9;border-radius:16px;background:linear-gradient(135deg,var(--forest),var(--forest-2));display:flex;flex-direction:column;align-items:center;justify-content:center;color:#cfe6df;border:1px solid rgba(255,255,255,.1);cursor:pointer;transition:transform .2s ease;}
+  .vsl-box:hover{transform:scale(1.01);}
+  .play{width:78px;height:78px;border-radius:50%;background:var(--mint);display:flex;align-items:center;justify-content:center;margin-bottom:18px;box-shadow:0 8px 24px rgba(27,239,140,.45);}
+  .play::after{content:"";border-left:24px solid #06251a;border-top:15px solid transparent;border-bottom:15px solid transparent;margin-left:6px;}
+  .vsl-label{font-weight:700;font-size:1.05rem;}
+
+  .stack{max-width:760px;margin:38px auto 0;}
+  .stack-item{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:12px;padding:20px 24px;margin-bottom:14px;}
+  .check{flex-shrink:0;width:30px;height:30px;border-radius:50%;background:var(--mint);display:flex;align-items:center;justify-content:center;color:#06251a;font-weight:800;margin-top:2px;}
+  .stack-item h3{font-size:1.08rem;margin-bottom:4px;}
+  .stack-item p{margin:0;color:var(--muted);font-size:.97rem;}
+
+  .portal-wrap{max-width:880px;margin:40px auto 0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 50px rgba(28,77,67,.18);}
+  .portal-wrap img{width:100%;display:block;}
+
+  .test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:38px;}
+  .test{background:#fff;border:1px solid var(--line);border-radius:14px;padding:26px;}
+  .test p.quote{color:var(--ink);font-size:1.02rem;margin-bottom:16px;}
+  .test-meta{display:flex;align-items:center;gap:12px;}
+  .avatar{width:46px;height:46px;border-radius:50%;background:linear-gradient(135deg,var(--forest),var(--mint));flex-shrink:0;}
+  .test-meta strong{color:var(--forest);font-size:.95rem;}
+  .test-meta span{color:var(--muted);font-size:.85rem;}
+
+  .about-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:48px;align-items:center;}
+  .headshot{border-radius:16px;overflow:hidden;aspect-ratio:1/1;border:1px solid var(--line);box-shadow:0 16px 40px rgba(28,77,67,.16);}
+  .headshot img{width:100%;height:100%;object-fit:cover;object-position:top center;display:block;}
+
+  .apply{background:linear-gradient(155deg,var(--forest) 0%,var(--forest-2) 100%);color:#fff;text-align:center;}
+  .apply h2{color:#fff;}
+  .apply p{color:#cfe6df;max-width:54ch;margin:18px auto 28px;font-size:1.1rem;}
+  .apply-tag{display:inline-block;background:rgba(27,239,140,.16);border:1px solid var(--mint);color:var(--mint);font-weight:700;font-size:.85rem;padding:7px 16px;border-radius:30px;margin-bottom:20px;letter-spacing:.05em;text-transform:uppercase;}
+
+  .faq{max-width:780px;margin:34px auto 0;}
+  .q{border:1px solid var(--line);border-radius:12px;margin-bottom:12px;background:#fff;overflow:hidden;}
+  .q-head{width:100%;text-align:left;background:none;border:none;cursor:pointer;padding:20px 24px;font-weight:700;font-size:1.05rem;color:var(--forest);display:flex;justify-content:space-between;align-items:center;gap:16px;font-family:'Poppins',sans-serif;}
+  .q-icon{flex-shrink:0;font-size:1.4rem;color:var(--mint-dark);transition:transform .25s ease;font-weight:800;}
+  .q.open .q-icon{transform:rotate(45deg);}
+  .q-body{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);}
+  .q-body p{padding:0 24px 20px;margin:0;}
+
+  .final{text-align:center;background:var(--bg-alt);}
+  .final h2{max-width:20ch;margin:0 auto 16px;}
+
+  footer{background:var(--forest);color:#bcd7ce;padding:40px 0;}
+  .foot-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:20px;}
+  .foot-nav{display:flex;gap:24px;flex-wrap:wrap;}
+  .foot-nav a{color:#bcd7ce;font-size:.92rem;transition:color .2s ease;}
+  .foot-nav a:hover{color:#fff;}
+  .copy{font-size:.85rem;color:#7fa99c;margin-top:8px;width:100%;}
+
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease, transform .6s ease;}
+  .reveal.show{opacity:1;transform:none;}
+  .eyebrow{text-transform:uppercase;letter-spacing:.12em;font-weight:800;font-size:.82rem;color:var(--mint-dark);margin-bottom:12px;font-family:'Poppins',sans-serif;}
+  .center{text-align:center;}
+
+  @media(max-width:860px){
+    h1{font-size:2rem;}h2{font-size:1.55rem;}
+    .hero-grid{grid-template-columns:1fr;gap:32px;}
+    .hero-photo{max-width:330px;}
+    .pillars{grid-template-columns:1fr;}
+    .test-grid{grid-template-columns:1fr;}
+    .pain-grid{grid-template-columns:1fr;}
+    .about-grid{grid-template-columns:1fr;gap:28px;}
+    .headshot{max-width:320px;}
+    section{padding:56px 0;}
+  }
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <div class="wrap nav-inner">
+    <img class="nav-logo" src="https://highticketsalesacademy.com/wp-content/uploads/2025/05/hing-ticket-sales-academy-logo.svg" alt="High Ticket Sales Academy" onerror="this.style.display='none';this.insertAdjacentHTML('afterend','<span class=\'wordmark\'>HIGH TICKET SALES ACADEMY</span>');">
+    <a href="#apply" class="btn btn-sm">Apply Now</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Go from a 9-5 to a <span class="hl">remote high-ticket closer.</span></h1>
+      <p class="hero-sub">Learn to close without cheesy tactics, then get placed in a real remote sales seat. Trained by the rep who sold eight figures and wrote the book on it.</p>
+      <a href="#apply" class="btn">Apply for the Path</a>
+      <p class="trust-line">Door-to-door to eight figures. Author of The Book on High Ticket Sales.</p>
+    </div>
+    <div class="hero-photo">
+      <img src="https://highticketsalesacademy.com/wp-content/uploads/2024/10/chad-aleo-hight-ticket-sales-academy-1.webp" alt="Chad Aleo, High Ticket Sales Trainer" loading="eager">
+    </div>
+  </div>
+</header>
+
+<!-- CREDIBILITY BAR -->
+<div class="cred">
+  <div class="wrap cred-grid">
+    <span class="badge">$10M-$20M+ in personal sales</span>
+    <span class="badge">INC 5000, four years running</span>
+    <span class="badge">Bestselling author</span>
+    <span class="badge">$300B remote sales industry</span>
+  </div>
+</div>
+
+<!-- PROBLEM -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow reveal">Let's be honest</p>
+    <h2 class="reveal">You know the money is out there. You just can't get in the door.</h2>
+    <p class="lead reveal">There is a $300 billion industry hiring closers who work from a laptop. You see the commission checks. You just have no idea how to actually become one. Sound familiar?</p>
+    <div class="pain-grid">
+      <div class="pain reveal">Your salary is capped and your time is not your own. You want commission income, not another raise.</div>
+      <div class="pain reveal">The thought of "selling" makes you cringe. You do not want to be the cheesy, pushy guy.</div>
+      <div class="pain reveal">Rejection scares you, so you freeze on the part of the job that actually pays.</div>
+      <div class="pain reveal">You bought a course that taught theory and left you with no skill and no job.</div>
+      <div class="pain reveal">You have no clue how to land a remote closing role or what companies even want.</div>
+      <div class="pain reveal">You watch other closers post their numbers and wonder what they know that you don't.</div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUTION -->
+<section class="alt">
+  <div class="wrap">
+    <p class="eyebrow reveal center">The fix</p>
+    <h2 class="reveal center">The Fearless Closer Path</h2>
+    <p class="lead reveal center" style="margin:14px auto 0;">Three steps that turn a 9-5er into a placed remote closer. This is what we build together.</p>
+    <div class="pillars">
+      <div class="card reveal">
+        <div class="pill-num">1</div>
+        <h3>The Fearless Mindset</h3>
+        <p>Sales is rejection therapy with a commission check. We rewire how you handle the no so the yes stops scaring you. This is where most people quit. You won't.</p>
+      </div>
+      <div class="card reveal">
+        <div class="pill-num">2</div>
+        <h3>The Closing System</h3>
+        <p>Read the four buyer types, frame the offer, and challenge the prospect to act. The real mechanics of a remote high-ticket close. No scripts that make you cringe.</p>
+      </div>
+      <div class="card reveal">
+        <div class="pill-num">3</div>
+        <h3>Get Placed</h3>
+        <p>Positioning, outreach, and interviews that land you a real remote closing seat. We do not just teach you to sell. We help you get in the door.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VSL -->
+<section>
+  <div class="wrap">
+    <h2 class="reveal center">Watch this first</h2>
+    <div class="vsl-box reveal">
+      <div class="play"></div>
+      <div class="vsl-label">[VSL: The two skills that turn a 9-5er into a remote closer]</div>
+    </div>
+  </div>
+</section>
+
+<!-- OFFER STACK -->
+<section class="alt">
+  <div class="wrap">
+    <p class="eyebrow reveal center">What you get</p>
+    <h2 class="reveal center">Inside the Academy</h2>
+    <p class="lead reveal center" style="margin:14px auto 0;">The full path, the certification, and the support that actually gets you into a seat.</p>
+    <div class="stack">
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>The full Fearless Closer Path curriculum</h3><p>Mindset, the closing system, and placement. Step by step, no fluff, in the order that works.</p></div></div>
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>Certified Setter and Certified Closer training</h3><p>Recognized certifications that show companies you are trained and ready to close.</p></div></div>
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>Live coaching and role-play reps</h3><p>Practice the close on real reps, not in your head. Get feedback until it is automatic.</p></div></div>
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>Placement support</h3><p>Positioning, outreach, and interview prep to land a real remote high-ticket role.</p></div></div>
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>A community of closers</h3><p>No tire-kickers. Reps who are getting placed and posting real numbers, sharing what works.</p></div></div>
+      <div class="stack-item reveal"><div class="check">&#10003;</div><div><h3>The book and the frameworks</h3><p>The four buyer types, the offer frame, and the playbooks from a rep who sold eight figures.</p></div></div>
+    </div>
+    <div class="portal-wrap reveal">
+      <img src="https://highticketsalesacademy.com/wp-content/uploads/2024/10/course-portal-1-scaled.webp" alt="Inside the High Ticket Sales Academy course portal" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- SOCIAL PROOF -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow reveal center">What people say</p>
+    <h2 class="reveal center">Real words from real readers and students</h2>
+    <div class="test-grid">
+      <div class="test reveal">
+        <p class="quote">"The value from this book is a true 'in the trenches' knowledge that you will be able to replicate."</p>
+        <div class="test-meta"><div class="avatar"></div><div><strong>Chandler Bolt</strong><br><span>Forbes 30 Under 30, founder of selfpublishing.com</span></div></div>
+      </div>
+      <div class="test reveal">
+        <p class="quote">"The practical tips and strategies are like gold. No fluff, just actionable advice."</p>
+        <div class="test-meta"><div class="avatar"></div><div><strong>Luis Perez</strong><br><span>Reader, The Book on High Ticket Sales</span></div></div>
+      </div>
+      <div class="test reveal">
+        <p class="quote">"You guys literally changed my life."</p>
+        <div class="test-meta"><div class="avatar"></div><div><strong>Daniel A.</strong><br><span>Academy student</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="alt">
+  <div class="wrap about-grid">
+    <div class="headshot reveal">
+      <img src="https://highticketsalesacademy.com/wp-content/uploads/2024/10/chad-aleo-hight-ticket-sales-academy-1.webp" alt="Chad Aleo" loading="lazy">
+    </div>
+    <div>
+      <p class="eyebrow reveal">Who's Chad</p>
+      <h2 class="reveal">I started by knocking doors.</h2>
+      <p class="reveal">My first real sales job was door-to-door. I made $50K in a single summer and learned the only skill that ever mattered: how to handle the no and keep going. From there I built an insurance agency with 23 agents, then moved into high-ticket remote sales.</p>
+      <p class="reveal">Over the next few years I personally sold eight figures, helped grow a company onto the INC 5000 four years in a row, and became the record holder for revenue by a single rep. Then I wrote the book on it, endorsed by a Forbes 30 Under 30 founder.</p>
+      <p class="reveal">I built the Academy because courses teach you what to do and then leave you alone. This is where we train the skill, certify you, and help you actually get placed in a seat.</p>
+    </div>
+  </div>
+</section>
+
+<!-- APPLY CTA -->
+<section class="apply" id="apply">
+  <div class="wrap">
+    <span class="apply-tag reveal">Application only</span>
+    <h2 class="reveal">This isn't for everyone.</h2>
+    <p class="reveal">We put our name behind the people we place, so we are picky about who gets in. If you are serious about becoming a remote closer and willing to do the reps, apply and we'll get on a call to see if you're a fit. No pressure, no cheesy pitch. Just two people talking straight.</p>
+    <a href="#apply" class="btn reveal" onclick="alert('Application form goes here at launch.');return false;">Apply for the Path</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section>
+  <div class="wrap">
+    <p class="eyebrow reveal center">Straight answers</p>
+    <h2 class="reveal center">Questions you're probably asking</h2>
+    <div class="faq">
+      <div class="q"><button class="q-head">I have zero sales experience. Is this for me?<span class="q-icon">+</span></button><div class="q-body"><p>Yes. The Path is built for 9-5ers and beginners. I started by knocking doors with no experience. We train the mindset and the skill from scratch, then help you get placed. No background required, just the willingness to do the reps.</p></div></div>
+      <div class="q"><button class="q-head">I've bought sales courses before and got nothing out of them.<span class="q-icon">+</span></button><div class="q-body"><p>Most courses hand you videos and walk away. The difference here is placement. We do not just teach you to close, we certify you and help you land an actual remote seat. The skill is worthless if nobody hires you to use it.</p></div></div>
+      <div class="q"><button class="q-head">How much is it?<span class="q-icon">+</span></button><div class="q-body"><p>It's application-based. We talk about fit and investment on the call. It's a serious commitment for people who are serious about a new career, and we only want closers in the room who are ready to do the work.</p></div></div>
+      <div class="q"><button class="q-head">I'm scared of rejection and sounding salesy.<span class="q-icon">+</span></button><div class="q-body"><p>That's literally step one. Sales is rejection therapy with a commission check, and the people who get annoyed at you were never going to buy anyway. We teach you to read the buyer and frame the offer, not to push with cheesy tactics.</p></div></div>
+      <div class="q"><button class="q-head">Can I really do this remotely?<span class="q-icon">+</span></button><div class="q-body"><p>That's the whole point. High-ticket closing is a $300 billion industry and most of it happens over a laptop and a phone. Companies are hiring trained remote closers right now. We help you become one they want.</p></div></div>
+      <div class="q"><button class="q-head">How long until I'm placed?<span class="q-icon">+</span></button><div class="q-body"><p>It depends on how fast you do the reps. Some people move quickly, some take longer to get the mindset right. This is a skill and a career, not a lottery ticket. Put in the work and the path is real.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final">
+  <div class="wrap">
+    <h2 class="reveal">The book was chapter one. This is where you become the closer.</h2>
+    <p class="lead reveal center" style="margin:0 auto 28px;">You already know the money is out there. Now build the skill and get the seat.</p>
+    <a href="#apply" class="btn reveal">Apply for the Path</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap foot-inner">
+    <div class="wordmark" style="color:#fff;">CHAD ALEO</div>
+    <div class="foot-nav">
+      <a href="#apply">Apply</a>
+      <a href="#">The Book</a>
+      <a href="#">Free Training</a>
+      <a href="#">The Academy</a>
+    </div>
+    <div class="copy">&copy; 2026 Chad Aleo. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } });
+  },{threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+
+  document.querySelectorAll('.q-head').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var q = btn.parentElement;
+      var body = q.querySelector('.q-body');
+      var isOpen = q.classList.contains('open');
+      document.querySelectorAll('.q').forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.q-body').style.maxHeight = null;
+      });
+      if(!isOpen){ q.classList.add('open'); body.style.maxHeight = body.scrollHeight + 'px'; }
+    });
+  });
+</script>
+</body>
+</html>
